@@ -26,3 +26,5 @@ Recaps: last slide is `appslides.recap_slide(number_of_verbs, out)`.
 Then add the app badge: `appslides.longv(video_with_audio.mp4, out.mp4)`.
 
 Screen images in assets/ are real app screens; other verbs are redrawn on top in the app's design.
+
+- Long YouTube videos: use long_app.py (phone frame layout), not long.py with a badge. For a new verb, add its forms, tips and examples there, and make the thumbnail with it.
